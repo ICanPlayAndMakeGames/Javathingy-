@@ -1,5 +1,19 @@
 package org.example.serverlets;
 
-@WebServerlet()
-public class TestingServerlet {
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+
+@WebServlet("/testing1")
+public class TestingServerlet extends HttpServlet {
+
+    protected void doGet(HttpServletRequest request, HttpServletResponse res){
+
+        System.out.println("The person clicked on this thingy");
+
+    }
+
+
+
 }
