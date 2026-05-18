@@ -10,7 +10,9 @@ public class TestingServerlet extends HttpServlet {
 
     protected void doGet(HttpServletRequest request, HttpServletResponse res){
 
-        System.out.println("The person clicked on this thingy");
+        String Header = request.getParameter("Param1");
+
+        System.out.println(Header);
 
     }
 
